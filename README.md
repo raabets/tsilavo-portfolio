@@ -10,6 +10,12 @@ Site statique (HTML/CSS, sans dépendance), publié avec GitHub Pages, en trois 
 - `en.html` : anglais
 - `mg.html` : malgache
 
-Une modification de contenu doit être reportée dans les trois fichiers.
+`a-propos.html`, `projets.html` et `contact.html` redirigent vers les sections de `index.html` (anciens liens).
 
-Après une modification de `css/style.css`, change le numéro `?v=...` dans les trois fichiers HTML pour que les navigateurs chargent le nouveau style.
+CV : `CV_Tsilavonianja.pdf` (pages française et malgache) et `CV_Tsilavonianja_EN.pdf` (page anglaise).
+
+## Mise à jour
+
+- Une modification de contenu doit être reportée dans les trois fichiers.
+- Après une modification de `css/style.css`, change le numéro `?v=...` dans les trois fichiers HTML pour que les navigateurs chargent le nouveau style.
+- Après le remplacement d'un CV, change de la même façon le `?v=...` de son lien.
